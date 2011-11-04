@@ -1,5 +1,5 @@
 Can't find the answer you need? Send me a note at wordcram-at-gmail,
-or ask [@wordcram on twitter](http://twitter.com/wordcram).
+or [ask me on twitter](http://twitter.com/wordcram).
 
 # What can it do?
 
@@ -25,18 +25,26 @@ void mouseClicked() {
 }
 ```
 
-For a complete running sketch like this, check out Sketchbook >
+For a complete running example sketch, check out Sketchbook >
 libraries > WordCram > tutorials > L_clickableWords.
 
 ## Can it write to PDF?
 
-Yes! It was added in the 0.5 release.
+Yes! It was added in the 0.5 release, and announced [here](http://wordcram.org/2011/04/28/new-daily-wordcram-to-pdf/).
+
+To make a word cloud PDF, just `import processing.pdf.*;`, and
+set up your sketch with `size(<yourWidth>, <yourHeight>, PDF, "path/to/your.pdf");`
 
 ## Does it work with Processing.js?
 
 No, but I'm looking into it. It depends on whether javascript can
 "sense" the shape of the words to detect collisions. But it would be
 really cool to see word clouds in the browser.
+
+If you know anything about turning fonts or words into something like
+a
+[java.awt.Shape](http://download.oracle.com/javase/6/docs/api/java/awt/Shape.html),
+let me know!
 
 # Something's not working right
 
