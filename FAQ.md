@@ -25,15 +25,21 @@ void mouseClicked() {
 }
 ```
 
-For a complete running example sketch, check out Sketchbook >
-libraries > WordCram > tutorials > L_clickableWords.
+For a complete running example sketch, check out File > Examples >
+Contributed Libraries > WordCram > tutorial > L_clickableWords.
 
 ## Can it write to PDF?
 
-Yes! It was added in the 0.5 release, and announced [here](http://wordcram.org/2011/04/28/new-daily-wordcram-to-pdf/).
+Yes! It was added in the 0.5 release, and announced
+[here](http://wordcram.org/2011/04/28/new-daily-wordcram-to-pdf/).
 
-To make a word cloud PDF, just `import processing.pdf.*;`, and
-set up your sketch with `size(<yourWidth>, <yourHeight>, PDF, "path/to/your.pdf");`
+To make a word cloud PDF, make your word cram sketch like you normally
+would, except:
+- add `import processing.pdf.*;` to the top
+- set up your sketch with `size(<yourWidth>, <yourHeight>, PDF, "path/to/your.pdf");`
+
+You can see a full example under File > Examples > Contributed
+Libraries > WordCram > OtherExamples > renderToPdf.
 
 ## Does it work with Processing.js?
 
