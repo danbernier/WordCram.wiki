@@ -35,6 +35,7 @@ Yes! It was added in the 0.5 release, and announced
 
 To make a word cloud PDF, make your word cram sketch like you normally
 would, except:
+
 * add `import processing.pdf.*;` to the top
 * set up your sketch with `size(<yourWidth>, <yourHeight>, PDF, "path/to/your.pdf");`
 
