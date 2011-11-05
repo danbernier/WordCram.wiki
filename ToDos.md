@@ -1,3 +1,7 @@
+# Managing ToDos
+
+Move these into either a) the README, or b) issues.
+
 # Documentation and Examples
 
 ~~Installation documentation (like a standard Processing library)~~
@@ -143,7 +147,7 @@ enough for now.  If it becomes too slow, try a quad-tree._
 sub-class Word for simple things.~~ _Word.getProperty and
 Word.setProperty._
 
-# Building !WordCram
+# Building WordCram
 
 ~~GZip the tar downloads.~~
 
