@@ -1,4 +1,4 @@
-# Building WordCram
+# Build WordCram
 
 ...for your own devious purposes.
 
