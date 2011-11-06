@@ -1,33 +1,49 @@
-#summary How to build WordCram from source, for your own devious purposes
-#labels Phase-Implementation
+# Building WordCram
+
+...for your own devious purposes.
 
 *Warning!* These directions have been rattled off from memory, so if
 something doesn't work, send me a note at wordcram at gmail.
 
-= Requirements =
+## Requirements
 
 You'll need:
 
-  * svn
+  * git
   * eclipse
   * ant
   * Processing
 
-= Getting the Source =
+## Get the source
 
-Just follow Google's [http://code.google.com/p/wordcram/source/checkout directions for getting the source].
+`git clone git@github.com:danbernier/WordCram.git wordcram`
 
-= Building !WordCram =
+## Build WordCram
 
-1. Make a build.properties file in your !WordCram directory, with the
-a property named `processing.sketchFolder`, set to the path of your
+1. Make a build.properties file in your WordCram directory, with the a
+property named `processing.sketchFolder`, set to the path of your
 Processing sketch folder.  (It's used in the `publish.local` task,
-which builds !WordCram and updates your Processing installation, so
+which builds WordCram and updates your Processing installation, so
 you can test out your changes quickly.)
 
-2. `cd` into your !WordCram directory, and run `ant`.  This will
+2. `cd` into your WordCram directory, and run `ant`.  This will
 create a `build` directory, compile the code, run a few unit tests,
 and build a wordcram.jar for you under `build/p5lib/WordCram/library`.
+
+## Something like this:
+
+```
+git clone git@github.com:danbernier/WordCram.git wordcram
+cd wordcram
+echo 'processing.sketchFolder=/path/to/sketchFolder' > build.properties
+ant
+```
+
+When you're ready to try your new WordCram in a Processing sketch:
+
+```
+ant publish.local
+```
 
 That should be it!  Let me know at wordcram at gmail if you have any
 problems.

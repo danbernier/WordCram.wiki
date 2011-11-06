@@ -1,8 +1,10 @@
-# Managing ToDos
+# ToDos
+
+## Managing ToDos
 
 Move these into either a) the README, or b) issues.
 
-# Documentation and Examples
+## Documentation and Examples
 
 ~~Installation documentation (like a standard Processing library)~~
 
@@ -22,7 +24,7 @@ Make a WordCram API cheat-sheet.
   * ~~Word.setSize(), Word.setPlace(), etc.~~
   * ~~Word.getRenderedPlace() vs Word.getTargetedPlace()~~ _for troubleshooting, too_
 
-## WordCrams to Create
+### WordCrams to Create
 
 ~~[The US Constitution](http://www.usconstitution.net/const.txt)~~,
 ~~[popular baby
@@ -41,9 +43,11 @@ files.  Once that's in place, the example can be included with the
 rest of them, and this can be crossed off._
 
 
-# Plug-in Improvements
+## Plug-in Improvements
 
-## Color
+Rename everything from Colorer/Fonter/Sizer etc. to ColorPicker, FontPicker, etc. Provide them as aliases for a while.
+
+### Color
 
 Pick some really nice default fonts & colors for demos.  Look at
 [colourlovers.com](http://www.colourlovers.com/palette/1281472/Hybrid?widths=1).
@@ -51,7 +55,7 @@ Pick some really nice default fonts & colors for demos.  Look at
 Colorers something like http://colorschemedesigner.com's Mono(hue),
 Complement(hue), Triad(hue, offsetAngle), etc.
 
-## Auto-Angler
+### Auto-Angler
 
 An auto-angler that decides whether to rotate a word or not, based on
 the destination's aspect ratio.  If it's wide & short, longer words
@@ -64,13 +68,13 @@ double lenPercentile = maxWordLen / thisWordLen;
 //...not sure of the math here, work it out
 ```
 
-## Placers
+### Placers
 
 A placer that renders bigger words horizontally by weight, and
 vertically close to the bottom -- should produce a right triangle w/
 the right angle in the bottom left.
 
-## Text Sources
+### Text Sources
 
 new DeliciousTagsTextLoader(username), new RssTextLoader(url), ~~new
 HtmlTextLoader(url)~~, new TwitterStreamTextLoader(twitterer), new
@@ -90,9 +94,12 @@ Make a standard text format for saving (and re-loading) Words, so you
 can generate your word weights once, and store it (for faster
 applets).
 
-# Core Improvements
+Allow for MULTIPLE text sources - make the methods additive, so
+calling `fromWebPage('')` twice gets them both.
 
-## Layout
+## Core Improvements
+
+### Layout
 
 ~~Get the words to render closer to where the Placer places them.  Right
 now, the PImage the word is rendered to is so large (to account for
@@ -115,7 +122,7 @@ re-rendering.  Try re-laying out words with the same settings.
 
 Arbitrary shapes, like tagxedo.com.
 
-## Performance
+### Performance
 
 When placing a word, remember which quadrant it's in.  When checking
 for colliding words, check the appropriate quadrant first, to speed
@@ -126,7 +133,7 @@ things up.
 ~~Give !WordCram a "max number of words to draw" parameter.~~
 _WordCram.maxNumberOfWordsToDraw(n)_
 
-## API
+### API
 
 ~~Give !WordCram a fluent builder interface (in addition to the huge one 
 already there), with sensible overloads (varargs) and sensible defaults.~~
@@ -147,7 +154,7 @@ enough for now.  If it becomes too slow, try a quad-tree._
 sub-class Word for simple things.~~ _Word.getProperty and
 Word.setProperty._
 
-# Building WordCram
+## Building WordCram
 
 ~~GZip the tar downloads.~~
 
