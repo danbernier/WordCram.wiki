@@ -12,6 +12,7 @@ You'll need:
   * git
   * eclipse
   * ant
+  * bundler & rake (I'm slowly moving to rake; for now, it just calls out to ant)
   * Processing
 
 ## Get the source
