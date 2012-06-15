@@ -27,7 +27,15 @@ Processing sketch folder.  (It's used in the `publish.local` task,
 which builds WordCram and updates your Processing installation, so
 you can test out your changes quickly.)
 
-2. `cd` into your WordCram directory, and run `ant`.  This will
+2. Install bundler, & rake. `cd` into your WordCram directory (trust 
+the .rvmrc, if you're using rvm), and run:
+
+```
+gem install bundler
+bundle install
+```
+
+3. Run `rake`.  This will
 create a `build` directory, compile the code, run a few unit tests,
 and build a wordcram.jar for you under `build/p5lib/WordCram/library`.
 
@@ -37,13 +45,15 @@ and build a wordcram.jar for you under `build/p5lib/WordCram/library`.
 git clone git@github.com:danbernier/WordCram.git wordcram
 cd wordcram
 echo 'processing.sketchFolder=/path/to/sketchFolder' > build.properties
-ant
+gem install bundler
+bundle install
+rake
 ```
 
 When you're ready to try your new WordCram in a Processing sketch:
 
 ```
-ant publish.local
+rake publish.local
 ```
 
 That should be it!  Let me know at wordcram at gmail if you have any
