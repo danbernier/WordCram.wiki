@@ -161,4 +161,4 @@ Word.setProperty._
 Better unit tests: use [Mockito](http://code.google.com/p/mockito/)?
 _In progress_
 
-Replace ant with rake, on jruby.
+~~Replace ant with rake, on jruby.~~ Well, it's not on jruby, but that's easy to switch.
