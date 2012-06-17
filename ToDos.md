@@ -124,6 +124,8 @@ Arbitrary shapes, like tagxedo.com.
 
 ### Performance
 
+Try simulated annealing, as mentioned in [the blog](http://wordcram.org/2012/02/22/faster-wordcrams-an-experiment/).
+
 When placing a word, remember which quadrant it's in.  When checking
 for colliding words, check the appropriate quadrant first, to speed
 things up.
