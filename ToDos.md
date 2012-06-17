@@ -105,7 +105,7 @@ calling `fromWebPage('')` twice gets them both.
 now, the PImage the word is rendered to is so large (to account for
 rotated words), that there's a lot of background color between the
 point and the first pixels of the word.  This makes it harder to
-effectively code up a !WordPlacer, and get the output you want.~~
+effectively code up a WordPlacer, and get the output you want.~~
 _*DONE:* switched to java.awt.Shapes, which take up minimal room._
 
 ~~Move around rendering process -- separate word placement from word
@@ -130,21 +130,21 @@ When placing a word, remember which quadrant it's in.  When checking
 for colliding words, check the appropriate quadrant first, to speed
 things up.
 
-~~Parameterize minShapeSize.~~ _!WordCram.minShapeSize(n)_
+~~Parameterize minShapeSize.~~ _WordCram.minShapeSize(n)_
 
-~~Give !WordCram a "max number of words to draw" parameter.~~
+~~Give WordCram a "max number of words to draw" parameter.~~
 _WordCram.maxNumberOfWordsToDraw(n)_
 
 ### API
 
 Rename WordFonter, etc to FontPicker, etc.
 
-~~Give !WordCram a fluent builder interface (in addition to the huge one 
+~~Give WordCram a fluent builder interface (in addition to the huge one 
 already there), with sensible overloads (varargs) and sensible defaults.~~
 
 Add more overloads to the fluent builder API.
 
-~~Let users pass a destination PGraphics to !WordCram, so it can go to
+~~Let users pass a destination PGraphics to WordCram, so it can go to
 something other than the host PApplet.~~ _Thanks, Felix!_
 
 ~~Fix up `printSkippedWords` so it's clearer.~~ _Renamed it
