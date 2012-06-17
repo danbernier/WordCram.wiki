@@ -135,6 +135,8 @@ _WordCram.maxNumberOfWordsToDraw(n)_
 
 ### API
 
+Rename WordFonter, etc to FontPicker, etc.
+
 ~~Give !WordCram a fluent builder interface (in addition to the huge one 
 already there), with sensible overloads (varargs) and sensible defaults.~~
 
