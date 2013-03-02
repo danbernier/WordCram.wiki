@@ -63,7 +63,7 @@ If you're loading your fonts with
 instead. `loadFont` doesn't work as well for rendering characters at
 different sizes.
 
-## Why don't any of my words show up?
+## Why don't _any_ of my words show up?
 
 Are you using something like `Colorers.pickFrom(0)` or
 `Colorers.pickFrom(255)`?  Try using `Colorers.pickFrom(color(0))` and
@@ -79,3 +79,9 @@ invisible.
 `Colorers.pickFrom()` takes a _bunch_ of colors, so it treats each
 integer it gets as a Processing color/integer.  This is really a
 misleading API, and it should be sorted out.
+
+## Why don't _all_ of my words show up?
+
+Long story short: there probably isn't enough room to place all the words 
+where you want them to go. Try making them smaller, or moving them around.
+You can [read more about it on the blog](http://wordcram.org/2013/03/02/why-dont-all-my-words-show-up/).
