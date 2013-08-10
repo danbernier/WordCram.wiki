@@ -6,15 +6,6 @@ Move these into either a) the README, or b) issues.
 
 ## Documentation and Examples
 
-~~Installation documentation (like a standard Processing library)~~
-
-~~Create more examples, and get them into the downloads.~~
-
-~~Make JavaDoc.  Put it in the code, and put it in the ant script.
-Generate it into a `reference` folder, with an index.html, per the
-[library
-guidelines](http://code.google.com/p/processing/wiki/LibraryGuidelines)~~.
-
 Generate wiki-page documentation for WordPlacers, WordColorers, etc,
 from javadoc comments?  Auto-deploy them to the wiki svn?
 
@@ -26,12 +17,8 @@ Make a WordCram API cheat-sheet.
 
 ### WordCrams to Create
 
-~~[The US Constitution](http://www.usconstitution.net/const.txt)~~,
-~~[popular baby
-names](http://www.census.gov/genealogy/names/names_files.html)~~, [The
-Cathedral and the
-Bazaar](http://catb.org/esr/writings/cathedral-bazaar/), [The Art of
-Unix Programming](http://www.faqs.org/docs/artu/)
+[The Cathedral and the Bazaar](http://catb.org/esr/writings/cathedral-bazaar/), 
+[The Art of Unix Programming](http://www.faqs.org/docs/artu/)
 
 ~~A Blog header from WordCram's source.  The odd dimensions will be a
 good test, and it'll require a text provider that can parse out Java
@@ -76,9 +63,8 @@ the right angle in the bottom left.
 
 ### Text Sources
 
-new DeliciousTagsTextLoader(username), new RssTextLoader(url), ~~new
-HtmlTextLoader(url)~~, new TwitterStreamTextLoader(twitterer), new
-JavaSourceCodeTextLoader(srcDir)
+new DeliciousTagsTextLoader(username), new RssTextLoader(url), 
+new TwitterStreamTextLoader(twitterer), new JavaSourceCodeTextLoader(srcDir)
 
 _Not sure of this one:_ API change for TextSources: move WordCram
 methods include/excludeNumbers, withStopWords, and
@@ -86,9 +72,6 @@ upper/lower/keepCase onto the TextSource.  Rather than WordCram's
 fromWebPage() and fromTextFile(), it'd just have `fromTextSource(new
 TextFile(path, this).excludeNumbers().upperCase())`.  _Well, that last
 part sucks.  Maybe not._
-
-~~Text parsing options: case-sensitivity, and whether numbers are
-included.~~
 
 Make a standard text format for saving (and re-loading) Words, so you
 can generate your word weights once, and store it (for faster
@@ -108,11 +91,6 @@ point and the first pixels of the word.  This makes it harder to
 effectively code up a WordPlacer, and get the output you want.~~
 _*DONE:* switched to java.awt.Shapes, which take up minimal room._
 
-~~Move around rendering process -- separate word placement from word
-rendering, and render as late as possible.  Cleaner organization, and
-will let words be re-colored without being placed again, or re-laid
-out without being Shaped again.~~
-
 Keep words from going off-screen.  Scale the window (somehow) to fit
 words in, when they run off-screen.  There's some basic
 bounds-checking now, but it could be a lot better.
@@ -130,39 +108,17 @@ When placing a word, remember which quadrant it's in.  When checking
 for colliding words, check the appropriate quadrant first, to speed
 things up.
 
-~~Parameterize minShapeSize.~~ _WordCram.minShapeSize(n)_
-
-~~Give WordCram a "max number of words to draw" parameter.~~
-_WordCram.maxNumberOfWordsToDraw(n)_
-
 ### API
 
 Rename WordFonter, etc to FontPicker, etc.
 
-~~Give WordCram a fluent builder interface (in addition to the huge one 
-already there), with sensible overloads (varargs) and sensible defaults.~~
-
 Add more overloads to the fluent builder API.
-
-~~Let users pass a destination PGraphics to WordCram, so it can go to
-something other than the host PApplet.~~ _Thanks, Felix!_
-
-~~Fix up `printSkippedWords` so it's clearer.~~ _Renamed it
-`printWhenSkippingWords`, and clarified the javadoc._
 
 ~~Add a method to get the Word at the given (x,y) coordinates.~~
 _Done, with a naive implementation, without memoization.  Seems fast
 enough for now.  If it becomes too slow, try a quad-tree._
 
-~~Provide a way to set/get properties on Words, so you don't _have_ to
-sub-class Word for simple things.~~ _Word.getProperty and
-Word.setProperty._
-
 ## Building WordCram
-
-~~GZip the tar downloads.~~
 
 Better unit tests: use [Mockito](http://code.google.com/p/mockito/)?
 _In progress_
-
-~~Replace ant with rake, on jruby.~~ Well, it's not on jruby, but that's easy to switch.
