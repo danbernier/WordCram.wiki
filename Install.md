@@ -7,7 +7,7 @@ unzip, and copy it into the "libraries" folder.
 
 - Make sure you have Processing installed and working on your computer
     -- version 1.0 or greater should be fine.
-- [Download](https://github.com/danbernier/WordCram/downloads) and
+- [Download](http://wordcram.org/wordcram.1.0.0.zip) and
   unzip WordCram.
 
 - Open your Processing sketchbook folder, where all your sketches are
