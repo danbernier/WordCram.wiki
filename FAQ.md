@@ -31,7 +31,7 @@ Contributed Libraries > WordCram > tutorial > L_clickableWords.
 ## Can it write to PDF?
 
 Yes! It was added in the 0.5 release, and announced
-[here](http://wordcram.org/2011/04/28/new-daily-wordcram-to-pdf/).
+[here](http://wordcram.org/2011/04/28/new-daily-wordcram-to-pdf.html).
 
 To make a word cloud PDF, make your word cram sketch like you normally
 would, except:
