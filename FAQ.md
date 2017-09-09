@@ -84,4 +84,4 @@ misleading API, and it should be sorted out.
 
 Long story short: there probably isn't enough room to place all the words 
 where you want them to go. Try making them smaller, or moving them around.
-You can [read more about it on the blog](http://wordcram.org/2013/03/02/why-dont-all-my-words-show-up/).
+You can [read more about it on the blog](http://wordcram.org/2013/03/03/why-dont-all-my-words-show-up.html).
